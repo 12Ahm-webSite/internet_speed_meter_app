@@ -1,0 +1,49 @@
+name: internet_speed_meter_app
+description: "تطبيق قياس سرعة الإنترنت المباشر - يعرض سرعة التنزيل والرفع في الوقت الفعلي مع خدمة خلفية."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Icons
+  cupertino_icons: ^1.0.8
+
+  # Background Tasks
+  workmanager: ^0.9.0+3
+
+  # Local Notifications
+  flutter_local_notifications: ^14.1.5
+
+  # Network Connectivity Check
+  connectivity_plus: ^5.0.2
+
+  # Date & Time Formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # إذا أردت إضافة أيقونات مخصصة
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+
+  # إذا أردت إضافة خطوط مخصصة
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: assets/fonts/CustomFont-Regular.ttf
+  #       - asset: assets/fonts/CustomFont-Bold.ttf
+  #         weight: 700
